@@ -586,3 +586,19 @@ body {
   background-repeat: repeat;
 }
 
+/* ===== 縄文魂 ===== */
+.jomon-lead {
+  margin: 0 0 20px;
+  padding-left: 14px;
+  border-left: 6px solid var(--accent);  /* 左のピンクの線 */
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 1.7;
+}
+
+.jomon-text {
+  margin: 0;
+  font-size: 17px;
+  line-height: 1.9;
+}
+
